@@ -9,30 +9,29 @@
     "FormatSpy": "<gray>Spy: {0} -> {1}: {2}",
     "ConsoleDisplayName": "*console*"
   },
+  "OldFormatMessages": true,
   "UnfreezeOnDeath": true,
   "UnfreezeOnQuit": true,
   "EnableTextCommands": true,
-  "EnableDeathMessages": true,
-  "EnableJoinLeaveMessage": true,
+  "EnableDeathMessages": false,
+  "EnableJoinLeaveMessage": false,
   "ShowPermissionOnErrorMessage": true,
   "SaveCommandCooldowns": false,
+  "Allow_Structures_Buildings": true,
+  "Allow_Barricades_Buildings": true,
   "EnablePollRunningMessage": true,
   "PollRunningMessageCooldown": 20,
   "ServerFrameRate": -1,
   "BackDelay": 10,
   "ItemSpawnLimit": 10,
+  "AmmoCommandSpawnLimit": 10,
   "AntiSpam": {
     "Enabled": true,
     "Interval": 3
   },
-  "Updater": {
-    "CheckUpdates": true,
-    "DownloadLatest": true,
-    "AlertOnJoin": true
-  },
   "Home": {
     "TeleportDelay": 5,
-    "CancelTeleportWhenMove": true
+    "CancelTeleportWhenMove": false
   },
   "Warp": {
     "TeleportDelay": 5,
@@ -55,7 +54,7 @@
     "ResetGlobalCooldownWhenDie": false
   },
   "Tpa": {
-    "CancelTeleportWhenMove": true,
+    "CancelTeleportWhenMove": false,
     "ExpireDelay": 10,
     "TeleportDelay": 5
   },
@@ -65,65 +64,33 @@
     "UconomyCurrency": "$"
   },
   "AutoAnnouncer": {
-    "Interval": 30,
-    "RandomMessages": false,
-    "Enabled": false,
+    "lastindex": 0,
     "Messages": [
-      "<red>Automatic message 1",
-      "<green>Automatic message 2",
-      "<blue>Automatic message 3",
-      "<yellow>Automatic message 4",
-      "<magenta>Automatic message 5"
-    ]
+      {
+        "Text": "<color=red>[REMEMBER]</color> Mmmmm",
+        "Icon": "https://avatars.githubusercontent.com/u/16111599?s=200&v=4.png"
+      }
+    ],
+    "Interval": 10,
+    "Enabled": false
   },
   "AutoCommands": {
+    "CurrentTasks": [],
     "Commands": [
       {
         "RunOnce": false,
-        "Timer": 120,
-        "Commands": [
-          "say \"Be sure to drink your Ovaltine!\" 0 255 255",
-          "item * glue"
-        ]
-      },
-      {
-        "RunOnce": false,
-        "Timer": 900,
-        "Commands": [
-          "clear v",
-          "respawnvehicles"
-        ]
+        "Timer": 60,
+        "Commands": []
       }
     ],
     "Enabled": false
   },
-  /*
-    Blacklist for /item & /dropitem
-  */
   "GiveItemBlacklist": [],
-  /*
-    Blacklist for /vehicle
-  */
   "VehicleBlacklist": [],
   "EnabledSystems": [
-    "kits",
-    "warps"
+    "kits"
   ],
-  /*
-     Disable commands that you don't want use. For example, kits.
-     
-     "DisabledCommands": [
-         "kits",
-         "kit"
-     ]
-  */
-  "DisabledCommands": [],
-  /* 
-     uEssentials does not override commands from other plugins, so if you wan't uEssentials to do that, 
-     you'll need to specify the name of the command here.
-
-     e.g: "CommandsToOverride": [ "tpa" ]
-  */
-  "CommandsToOverride": []
+  "CommandsToOverride": [],
+  "DisabledCommands": []
 }
 ```
