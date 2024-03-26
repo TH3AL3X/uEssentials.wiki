@@ -301,7 +301,10 @@
 **Usage:** `/kit [kit_name] <player | *>`<br>
 **Permissions:**<br>
 \- `essentials.command.kit`<br>
-\- `essentials.command.kit.other` "Allow a player to give his kit to someone"<br>
+\- `essentials.command.kit.KITNAME`<br>
+\- `essentials.bypass.kitcost`<br>
+\- `essentials.bypass.kitcooldown`<br>
+\- `essentials.command.kit.KITNAME.other` Allow a player to give his kit to someone<br>
 
 ---
 <a name="kits"></a>
