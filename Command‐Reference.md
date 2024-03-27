@@ -7,6 +7,8 @@
 
 
 ## Quick links:
+ * [Gotobed](#gotobed) 
+ * [Checkowner](#checkowner) 
  * [Ascend](#ascend)  
  * [Back](#back)  
  * [Boom](#boom)  
@@ -72,6 +74,26 @@
  * [Warp](#warp)  
  * [Warps](#warps)  
 
+
+---
+
+<a name="gotobed"></a>
+**Name:** gotobed<br>
+**Description:** `Teleports to player bed".`<br>
+**Usage:** `/gotobed [player]`<br>
+**Aliases:**<br>
+**Permissions:**<br>
+\- `essentials.command.gotobed`<br>
+
+---
+
+<a name="checkowner"></a>
+**Name:** checkowner<br>
+**Description:** `Display the ownerID of a structure,barricade or vehicle".`<br>
+**Usage:** `/checkowner`<br>
+**Aliases:**<br>
+**Permissions:**<br>
+\- `essentials.command.checkowner`<br>
 
 ---
 
