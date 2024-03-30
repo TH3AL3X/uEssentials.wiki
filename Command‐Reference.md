@@ -80,7 +80,7 @@
 <a name="zombieignore"></a>
 **Name:** zombieignore<br>
 **Description:** `Ignore zombies agro.`<br>
-**Usage:** `/zombieignore`<br>
+**Usage:** `/zombieignore [player] or empty (you)`<br>
 **Aliases:**<br>
 **Permissions:**<br>
 \- `essentials.command.zombieignore`<br>
