@@ -7,6 +7,7 @@
 
 
 ## Quick links:
+ * [Zombieignore](#zombieignore) 
  * [Gotobed](#gotobed) 
  * [Checkowner](#checkowner) 
  * [Ascend](#ascend)  
@@ -74,6 +75,15 @@
  * [Warp](#warp)  
  * [Warps](#warps)  
 
+---
+
+<a name="zombieignore"></a>
+**Name:** zombieignore<br>
+**Description:** `Ignore zombies agro.`<br>
+**Usage:** `/zombieignore`<br>
+**Aliases:**<br>
+**Permissions:**<br>
+\- `essentials.command.zombieignore`<br>
 
 ---
 
