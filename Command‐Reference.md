@@ -84,6 +84,7 @@
 **Aliases:**<br>
 **Permissions:**<br>
 \- `essentials.command.zombieignore`<br>
+\- `essentials.command.zombieignore.other`<br>
 
 ---
 
