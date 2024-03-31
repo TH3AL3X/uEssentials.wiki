@@ -7,6 +7,8 @@
 
 
 ## Quick links:
+ * [Fly](#fly) 
+ * [SetAttachment](#setattachment) 
  * [Zombieignore](#zombieignore) 
  * [Gotobed](#gotobed) 
  * [Checkowner](#checkowner) 
@@ -74,6 +76,27 @@
  * [Vote](#vote)  
  * [Warp](#warp)  
  * [Warps](#warps)  
+
+---
+
+<a name="fly"></a>
+**Name:** fly<br>
+**Description:** `Just fly like a bird`<br>
+**Usage:** `/fly [player] or empty (you)`<br>
+**Aliases:**<br>
+**Permissions:**<br>
+\- `essentials.command.fly`<br>
+\- `essentials.command.fly.other`<br>
+
+---
+
+<a name="setattachment"></a>
+**Name:** setattachment<br>
+**Description:** `Set attachments to a weapon`<br>
+**Usage:** `/setattachment [item/itemname]`<br>
+**Aliases:**<br>
+**Permissions:**<br>
+\- `essentials.command.setattachment`<br>
 
 ---
 
