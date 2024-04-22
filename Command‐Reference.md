@@ -163,7 +163,7 @@
 <a name="clear"></a>
 **Name:** clear<br>
 **Description:** `Clear things`<br>
-**Usage:** `/clear [i = items, ev = empty vehicles] <distance>`<br>
+**Usage:** `/clear [i = items, ev = empty vehicles, z = zombies] <distance>`<br>
 **Permissions:**<br>
 \- `essentials.command.clear`<br>
 
