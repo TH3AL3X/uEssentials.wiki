@@ -114,7 +114,7 @@
 <a name="gotobed"></a>
 **Name:** gotobed<br>
 **Description:** `Teleports to player bed.`<br>
-**Usage:** `/gotobed [player]`<br>
+**Usage:** `/gotobed [player | steamid] [number of bed if has multiples]`<br>
 **Aliases:**<br>
 **Permissions:**<br>
 \- `essentials.command.gotobed`<br>
